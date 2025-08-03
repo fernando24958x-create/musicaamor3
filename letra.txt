@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Música para minha namorada</title>
+  <style>
+    body {
+      background-color: #fff0f5;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      background-color: #ff69b4;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #letra {
+      display: none;
+      margin-top: 30px;
+      white-space: pre-wrap;
+      font-size: 18px;
+      color: #333;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💖 Ouça minha música pra você 💖</h1>
+
+  <!-- Substitua 'minha-musica.mp3' pelo nome real do seu arquivo -->
+  <audio id="musica" src="minha-musica.mp3"></audio>
+
+  <button onclick="tocarMusica()">Ouvir Música</button>
+
+  <div id="letra">
+    <p>
+Nem sei quando começou  
+Só sei que o coração acelerou  
+Foi numa conversa  
+Que eu tive a certeza  
+
+Você era só uma voz do outro lado da tela  
+Mas me tocava como se estivesse mais perto que a janela  
+Sem rosto, sem abraço, sem olhar  
+E mesmo assim, comecei a te amar  
+
+Me apaixonei sem te ver  
+Sem saber teu cheiro  
+Mas sentia você em mim por inteiro  
+Cada palavra tua era como tocar  
+Num pedaço do céu sem precisar olhar  
+
+É estranho, eu sei, mas é verdadeiro  
+Esse amor nasceu no coração com a nossa conexão  
+Os dias passavam e eu te amando mais  
+Te imaginei mil vezes, sonhei demais  
+
+E cada sonho me deixou mais apaixonado  
+Tua voz virou refúgio, teu jeito virou fado  
+E sem perceber, eu já estava em suas mãos  
+Mesmo sem saber como é o teu olhar  
+Você já era a mulher dos meus planos  
+A quem eu quero pra sempre amar  
+
+E quando o dia chegar  
+Quando eu te encontrar  
+Vai ser como viver  
+O que o coração já quis contar  
+
+A distância atrapalha  
+Mas eu escolho te amar  
+Cada dia mais, até a gente se abraçar  
+
+Me apaixonei sem te ver  
+Mas com toda certeza  
+Te esperei com fé, com toda pureza  
+Foi real cada instante em que sonhei  
+E será mais real quando eu te abraçar  
+Não precisa ver pra entender  
+Que eu nasci... pra te ter  
+    </p>
+  </div>
+
+  <script>
+    function tocarMusica() {
+      const audio = document.getElementById("musica");
+      const letra = document.getElementById("letra");
+
+      audio.play();
+      letra.style.display = "block";
+    }
+  </script>
+
+</body>
+</html>

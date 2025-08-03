@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Música para o Amor da Minha Vida</title>
+  <style>
+    body {
+      background-image: url('fundo.png');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+      color: #fff;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #ffe;
+    }
+
+    .coracoes {
+      font-size: 30px;
+      margin: 10px 0;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 15px 30px;
+      font-size: 18px;
+      background-color: #ff1493;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      animation: piscar 1.2s infinite alternate;
+    }
+
+    @keyframes piscar {
+      from { opacity: 1; }
+      to { opacity: 0.6; }
+    }
+
+    button:hover {
+      background-color: #ff85c1;
+    }
+
+    #letra {
+      margin-top: 40px;
+      font-size: 20px;
+      white-space: pre-wrap;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+      min-height: 200px;
+    }
+
+    .verso {
+      display: none;
+    }
+
+    .verso.ativo {
+      display: block;
+      animation: aparecer 1s ease-in-out;
+      margin-bottom: 20px;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    #mensagemFinal {
+      display: none;
+      margin-top: 60px;
+      font-size: 22px;
+      color: #ff1493;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🩷Para o Amor da Minha Vida🩷</h1>
+
+  <audio id="musica" src="musica.mp3" preload="auto"></audio>
+
+  <button onclick="tocarMusica()">Ouvir Música</button>
+
+  <div id="letra">
+    <div class="verso" data-tempo="0">Nem sei quando começou</div>
+    <div class="verso" data-tempo="4">Só sei que o coração acelerou</div>
+    <div class="verso" data-tempo="8">Foi numa conversa</div>
+    <div class="verso" data-tempo="11">Que eu tive a certeza</div>
+    <div class="verso" data-tempo="15">Você era só uma voz do outro lado da tela</div>
+    <div class="verso" data-tempo="20">Mas me tocava como se estivesse mais perto que a janela</div>
+    <div class="verso" data-tempo="26">Sem rosto, sem abraço, sem olhar</div>
+    <div class="verso" data-tempo="30">E mesmo assim, comecei a te amar</div>
+    <div class="verso" data-tempo="35">Me apaixonei sem te ver</div>
+    <div class="verso" data-tempo="39">Sem saber teu cheiro</div>
+    <div class="verso" data-tempo="42">Mas sentia você em mim por inteiro</div>
+    <div class="verso" data-tempo="47">Cada palavra tua era como tocar</div>
+    <div class="verso" data-tempo="51">Num pedaço do céu sem precisar olhar</div>
+    <div class="verso" data-tempo="56">É estranho, eu sei, mas é verdadeiro</div>
+    <div class="verso" data-tempo="60">Esse amor nasceu no coração com a nossa conexão</div>
+    <div class="verso" data-tempo="66">Os dias passavam e eu te amando mais</div>
+    <div class="verso" data-tempo="70">Te imaginei mil vezes, sonhei demais</div>
+    <div class="verso" data-tempo="75">E cada sonho me deixou mais apaixonado</div>
+    <div class="verso" data-tempo="79">Tua voz virou refúgio, teu jeito virou fado</div>
+    <div class="verso" data-tempo="84">E sem perceber, eu já estava em suas mãos</div>
+    <div class="verso" data-tempo="88">Mesmo sem saber como é o teu olhar</div>
+    <div class="verso" data-tempo="92">Você já era a mulher dos meus planos</div>
+    <div class="verso" data-tempo="96">A quem eu quero pra sempre amar</div>
+    <div class="verso" data-tempo="100">E quando o dia chegar</div>
+    <div class="verso" data-tempo="104">Quando eu te encontrar</div>
+    <div class="verso" data-tempo="108">Vai ser como viver</div>
+    <div class="verso" data-tempo="112">O que o coração já quis contar</div>
+    <div class="verso" data-tempo="116">A distância atrapalha</div>
+    <div class="verso" data-tempo="120">Mas eu escolho te amar</div>
+    <div class="verso" data-tempo="124">Cada dia mais, até a gente se abraçar</div>
+    <div class="verso" data-tempo="129">Me apaixonei sem te ver</div>
+    <div class="verso" data-tempo="132">Mas com toda certeza</div>
+    <div class="verso" data-tempo="135">Te esperei com fé, com toda pureza</div>
+    <div class="verso" data-tempo="139">Foi real cada instante em que sonhei</div>
+    <div class="verso" data-tempo="143">E será mais real quando eu te abraçar</div>
+    <div class="verso" data-tempo="147">Não precisa ver pra entender</div>
+    <div class="verso" data-tempo="150">Que eu nasci... pra te ter</div>
+  </div>
+
+  <div id="mensagemFinal">
+    <p>
+      E FOI ASSIM QUE EU ME APAIXONEI SEM TE VER, AMOR 🩷<br><br>
+      OBRIGADO POR SER ESSA MULHER INCRÍVEL E MARAVILHOSA QUE VOCÊ É<br><br>
+      EU TE AMO MUITO MEU AMOR 🩷<br><br>
+      DEUS, EU E VOCÊ PRA SEMPRE, AMOR 🩷<br><br>
+      NUNCA VOU SOLTAR SUA MÃO 🩷
+    </p>
+    <div id="coraçãoFinal">🩷</div>
+  </div>
+
+  <script>
+    const audio = document.getElementById("musica");
+    const versos = document.querySelectorAll(".verso");
+    const mensagemFinal = document.getElementById("mensagemFinal");
+
+    function tocarMusica() {
+      audio.play();
+    }
+
+    audio.addEventListener("timeupdate", () => {
+      const tempoAtual = audio.currentTime;
+
+      versos.forEach((verso) => {
+        const tempoVerso = parseFloat(verso.getAttribute("data-tempo"));
+        if (tempoAtual >= tempoVerso) {
+          if (!verso.classList.contains("ativo")) {
+            verso.classList.add("ativo");
+            verso.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+        }
+      });
+
+      if (tempoAtual >= 153) {
+        mensagemFinal.style.display = "block";
+        mensagemFinal.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    });
+  </script>
+
+</body>
+</html>
